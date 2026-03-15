@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Title</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+    </style>
+</head>
+<body>
+    
+    <div>
+        <form method="post" action="formhandle.php">
+
+            <label for="date">Enter Date:</label>
+            <input type="date" id="date" name="date">
+            
+            <label for="name">Enter Venue Name:</label>
+            <input type="text" id="vname" name="vname">
+
+            <label for="number">Enter Party Size:</label>
+            <input type="number" id="number" name="partysize">
+            
+
+            <label for="option">Select Catering Grade:</label>
+            <select id="option" name="cgrade">
+                <option value="" selected>-- Any Catering Grade --</option>
+                <option value="1">1</option>
+                <option value="2">2</option>
+                <option value="3">3</option>
+                <option value="4">4</option>
+                <option value="5">5</option>
+            </select>
+            
+            <label for="sort-by">Sort By:</label>
+            <select id="sort-by" name="sort-by">
+                <option value="" selected>-- No Sort --</option>
+                <option value="name_asc">Name (Asc)</option>
+                <option value="name_desc">Name (Descending)</option>
+                <option value="capacity_asc">Capacity (Ascending)</option>
+                <option value="capacity_desc">Capacity (Descending)</option>
+                <option value="wkdp_asc">Weekday Price (Ascending)</option>
+                <option value="wkdp_dsc">Weekday Price (Descending)</option>
+                <option value="wknd_asc">Weekend Price (Ascending)</option>
+                <option value="wknd_dsc">Weekend Price (Descending)</option>
+            </select>
+
+            <label for="include-avg-score">Include Average Score:</label>
+            <input type="checkbox" id="include-avg-score" name="include-avg-score" value="yes">
+            <input type="submit" value="Submit">
+
+        
+        </form>
+    </div>
+
+    <script src="script.js"></script>
+
+    <script>
+
+    </script>
+</body>
+</html>

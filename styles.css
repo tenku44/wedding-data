@@ -1,0 +1,14 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-size: cover;
+    background-position: center;
+    background-color: rgb(197, 255, 243);
+}
+
+.venue-box {
+    border: 1px solid #e7e1e1; 
+    padding: 10px; 
+    margin-bottom: 20px; 
+    
+}
